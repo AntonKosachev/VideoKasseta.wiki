@@ -1,1 +1,1 @@
-идите все нахуй
+Welcome to the intercom wiki!
