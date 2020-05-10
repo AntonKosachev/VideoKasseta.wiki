@@ -1,1 +1,1 @@
-Welcome to the intercom wiki!
+Welcome to the VideoKasset wiki!
