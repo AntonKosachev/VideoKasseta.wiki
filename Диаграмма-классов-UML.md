@@ -1,0 +1,1 @@
+![](https://github.com/AntonKosachev/VideoKasseta/blob/master/Диаграммы/UML%20диаграмма%20классов.PNG)
