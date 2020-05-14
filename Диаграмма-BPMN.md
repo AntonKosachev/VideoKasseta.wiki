@@ -1,0 +1,1 @@
+![](https://github.com/AntonKosachev/VideoKasseta/blob/master/Диаграммы/Диаграмма%20BPMN.jpg)
