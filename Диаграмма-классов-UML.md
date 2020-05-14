@@ -1,1 +1,1 @@
-![](https://github.com/AntonKosachev/VideoKasseta/blob/master/Диаграммы/UML%20диаграмма%20классов.PNG)
+![](https://github.com/AntonKosachev/VideoKasseta/blob/master/Диаграммы/Диаграмма%20классов.jpg)
